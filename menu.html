@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Bar & Restaurant</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" type="text/css"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <!-- FLATICON -->
+    <link rel='stylesheet'
+        href='https://cdn-uicons.flaticon.com/4.0.0/uicons-thin-straight/css/uicons-thin-straight.css'>
+    <link rel='stylesheet'
+        href='https://cdn-uicons.flaticon.com/4.0.0/uicons-regular-straight/css/uicons-regular-straight.css'>
+</head>
+
+<body>
+    <header>
+        <!-- nav-logo -->
+        <div class="logo">
+            <img src="images/logo.jpg" alt="" class="logo_img">
+            <span>YOUNG BLOOD</span>
+        </div>
+
+        <!-- nav-icon -->
+        <input type="checkbox" id="menu-checkbox">
+        <label for="menu-checkbox" class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </label>
+
+        <!-- nav-link -->
+        <div class="menu">
+            <ul class="nav-list">
+                <li>
+                    <a href="index.html" class="nav-links">Home</a>
+                </li>
+                <li>
+                    <a href="about.html" class="nav-links">About</a>
+                </li>
+                <li>
+                    <a href="menu.html" class="nav-links active">Menu</a>
+                </li>
+                <li>
+                    <a href="event.html" class="nav-links">Events</a>
+                </li>
+                <li>
+                    <a href="gallery.html" class="nav-links">Gallery</a>
+                </li>
+            </ul>
+        </div>
+        <!-- Shopping icon -->
+        <a href="cart.html" class="nav-cart">
+            <div class="cart-icon">
+                <i class="fi fi-rs-shopping-bag"></i>
+            </div>
+        </a>
+    </header>
+
+    <main class="container">
+        <h1 class="menu_title">Browse Our Menu & Order Online</h1>
+        <div class="search">
+            <input type="text" name="search" id="searchinput" placeholder="Enter name you want to search">
+        </div>
+        <!-- Cocktails -->
+        <h3 class="Taste">Cocktails</h3>
+        <div class="product_container">
+            <!-- Start -->
+            <div class="product_item">
+                <div class="product_image">
+                    <img src="images/Margarita.png" alt="" class="product_img">
+                </div>
+                <div class="product_info">
+                    <h3 class="product_title">Margarita</h3>
+                    <!-- Rating -->
+                    <div class="product_detail">
+                        <div class="rate_price">
+                            <div class="rating">
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                            </div>
+                            <!-- Rating -->
+                            <p class="product_price">Price : $10.00</p>
+                        </div>
+                        <div class="shop">
+                            <button class="btn add-to-cart" data-name="Margarita" data-price="10.00">
+                                <i class="fa fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <p class="product_description">A refreshing cocktail made with tequila, lime juice, and orange
+                        liqueur, delivering a perfect balance of sweet and tangy flavors.</p>
+                </div>
+            </div>
+            <!-- End -->
+            <!-- Start -->
+            <div class="product_item">
+                <div class="product_image">
+                    <img src="images/Mojito.png" alt="" class="product_img">
+                </div>
+                <div class="product_info">
+                    <h3 class="product_title">Mojito</h3>
+                    <!-- Rating -->
+                    <div class="product_detail">
+                        <div class="rate_price">
+                            <div class="rating">
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                            </div>
+                            <!-- Rating -->
+                            <p class="product_price">Price : $9.00</p>
+                        </div>
+                        <div class="shop">
+                            <button class="btn add-to-cart" data-name="Mojito" data-price="9.00">
+                                <i class="fa fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <p class="product_description">A classic Cuban drink featuring fresh mint leaves, lime juice, white
+                        rum, and soda water for ultimate refreshment.</p>
+                </div>
+            </div>
+            <!-- End -->
+            <!-- Start -->
+            <div class="product_item">
+                <div class="product_image">
+                    <img src="images/Old Fashioned.png" alt="" class="product_img">
+                </div>
+                <div class="product_info">
+                    <h3 class="product_title">Old Fashioned</h3>
+                    <!-- Rating -->
+                    <div class="product_detail">
+                        <div class="rate_price">
+                            <div class="rating">
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                            </div>
+                            <!-- Rating -->
+                            <p class="product_price">Price : $14.00</p>
+                        </div>
+                        <div class="shop">
+                            <button class="btn add-to-cart" data-name="Old Fashioned" data-price="14.00">
+                                <i class="fa fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <p class="product_description">A timeless whiskey cocktail crafted with bitters, sugar, and citrus
+                        notes, offering a rich and sophisticated taste.</p>
+                </div>
+            </div>
+            <!-- End -->
+            <!-- Start -->
+            <div class="product_item">
+                <div class="product_image">
+                    <img src="images/Whiskey Sour.png" alt="" class="product_img">
+                </div>
+                <div class="product_info">
+                    <h3 class="product_title">Whiskey Sour</h3>
+                    <!-- Rating -->
+                    <div class="product_detail">
+                        <div class="rate_price">
+                            <div class="rating">
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                            </div>
+                            <!-- Rating -->
+                            <p class="product_price">Price : $11.00</p>
+                        </div>
+                        <div class="shop">
+                            <button class="btn add-to-cart" data-name="Whiskey Sour" data-price="11.00">
+                                <i class="fa fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <p class="product_description">Smooth whiskey blended with fresh lemon juice and syrup, creating a
+                        delightful balance of sweetness and acidity.</p>
+                </div>
+            </div>
+            <!-- End -->
+        </div>
+
+        <!-- Non-Alcoholic Drinks -->
+        <h3 class="Taste">Non-Alcoholic Drinks</h3>
+        <div class="product_container">
+            <!-- Start -->
+            <div class="product_item">
+                <div class="product_image">
+                    <img src="images/CocaCola.png" alt="" class="product_img">
+                </div>
+                <div class="product_info">
+                    <h3 class="product_title">CocaCola</h3>
+                    <!-- Rating -->
+                    <div class="product_detail">
+                        <div class="rate_price">
+                            <div class="rating">
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                            </div>
+                            <!-- Rating -->
+                            <p class="product_price">Price : $2.50</p>
+                        </div>
+                        <div class="shop">
+                            <button class="btn add-to-cart" data-name="CocaCola" data-price="2.50">
+                                <i class="fa fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <p class="product_description">A chilled can of Coca-Cola with its signature caramel flavor and
+                        refreshing fizz, perfect with any meal.</p>
+                </div>
+            </div>
+            <!-- End -->
+            <!-- Start -->
+            <div class="product_item">
+                <div class="product_image">
+                    <img src="images/Fruit_Smoothies.png" alt="" class="product_img">
+                </div>
+                <div class="product_info">
+                    <h3 class="product_title">Fruit Smoothies</h3>
+                    <!-- Rating -->
+                    <div class="product_detail">
+                        <div class="rate_price">
+                            <div class="rating">
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                            </div>
+                            <!-- Rating -->
+                            <p class="product_price">Price : $5.50</p>
+                        </div>
+                        <div class="shop">
+                            <button class="btn add-to-cart" data-name="Fruit Smoothies" data-price="5.50">
+                                <i class="fa fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <p class="product_description">Fresh seasonal fruits blended into a creamy smoothie, providing
+                        natural sweetness, vitamins, and a refreshing taste.</p>
+                </div>
+            </div>
+            <!-- End -->
+            <!-- Start -->
+            <div class="product_item">
+                <div class="product_image">
+                    <img src="images/Shark.webp" alt="" class="product_img">
+                </div>
+                <div class="product_info">
+                    <h3 class="product_title">Shark</h3>
+                    <!-- Rating -->
+                    <div class="product_detail">
+                        <div class="rate_price">
+                            <div class="rating">
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                            </div>
+                            <!-- Rating -->
+                            <p class="product_price">Price : $3.00</p>
+                        </div>
+                        <div class="shop">
+                            <button class="btn add-to-cart" data-name="Shark" data-price="3.00">
+                                <i class="fa fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <p class="product_description">An energizing drink packed with refreshing flavor and caffeine,
+                        ideal
+                        for boosting focus and staying active.</p>
+                </div>
+            </div>
+            <!-- End -->
+            <!-- Start -->
+            <div class="product_item">
+                <div class="product_image">
+                    <img src="images/Lemonade.png" alt="" class="product_img">
+                </div>
+                <div class="product_info">
+                    <h3 class="product_title">Lemonade</h3>
+                    <!-- Rating -->
+                    <div class="product_detail">
+                        <div class="rate_price">
+                            <div class="rating">
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                            </div>
+                            <!-- Rating -->
+                            <p class="product_price">Price : $4.00</p>
+                        </div>
+                        <div class="shop">
+                            <button class="btn add-to-cart" data-name="Lemonade" data-price="4.00">
+                                <i class="fa fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <p class="product_description">Freshly squeezed lemons mixed with chilled water and sweetness,
+                        creating a bright and thirst-quenching beverage.</p>
+                </div>
+            </div>
+            <!-- End -->
+        </div>
+
+        <!-- Snacks -->
+        <h3 class="Taste">Snacks</h3>
+        <div class="product_container">
+            <!-- Start -->
+            <div class="product_item">
+                <div class="product_image">
+                    <img src="images/French Fries.png" alt="" class="product_img">
+                </div>
+                <div class="product_info">
+                    <h3 class="product_title">French Fries</h3>
+                    <!-- Rating -->
+                    <div class="product_detail">
+                        <div class="rate_price">
+                            <div class="rating">
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                            </div>
+                            <!-- Rating -->
+                            <p class="product_price">Price : $5.00</p>
+                        </div>
+                        <div class="shop">
+                            <button class="btn add-to-cart" data-name="French Fries" data-price="5.00">
+                                <i class="fa fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <p class="product_description">Golden crispy potato fries seasoned to perfection, offering a
+                        crunchy
+                        texture and delicious savory flavor.</p>
+                </div>
+            </div>
+            <!-- End -->
+            <!-- Start -->
+            <div class="product_item">
+                <div class="product_image">
+                    <img src="images/Tea Leaf Salad.png" alt="" class="product_img">
+                </div>
+                <div class="product_info">
+                    <h3 class="product_title">Tea Leaf Salad</h3>
+                    <!-- Rating -->
+                    <div class="product_detail">
+                        <div class="rate_price">
+                            <div class="rating">
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                            </div>
+                            <!-- Rating -->
+                            <p class="product_price">Price : $6.50</p>
+                        </div>
+                        <div class="shop">
+                            <button class="btn add-to-cart" data-name="Tea Leaf Salad" data-price="6.50">
+                                <i class="fa fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <p class="product_description">A traditional Burmese salad featuring fermented tea leaves,
+                        crunchy
+                        nuts, and fresh vegetables with vibrant flavors.</p>
+                </div>
+            </div>
+            <!-- End -->
+            <!-- Start -->
+            <div class="product_item">
+                <div class="product_image">
+                    <img src="images/Chili Cheese Tots.png" alt="" class="product_img">
+                </div>
+                <div class="product_info">
+                    <h3 class="product_title tots">Chili Cheese Tots</h3>
+                    <!-- Rating -->
+                    <div class="product_detail">
+                        <div class="rate_price">
+                            <div class="rating">
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                            </div>
+                            <!-- Rating -->
+                            <p class="product_price">Price : $7.50</p>
+                        </div>
+                        <div class="shop">
+                            <button class="btn add-to-cart" data-name="Chili Cheese Tots" data-price="7.50">
+                                <i class="fa fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <p class="product_description"> Crispy potato tots topped with savory chili and melted cheese,
+                        creating a rich and satisfying snack.</p>
+                </div>
+            </div>
+            <!-- End -->
+            <!-- Start -->
+            <div class="product_item">
+                <div class="product_image">
+                    <img src="images/Beef Chili.png" alt="" class="product_img">
+                </div>
+                <div class="product_info">
+                    <h3 class="product_title">Beef Chili</h3>
+                    <!-- Rating -->
+                    <div class="product_detail">
+                        <div class="rate_price">
+                            <div class="rating">
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                                <i class="fi fi-ts-star"></i>
+                            </div>
+                            <!-- Rating -->
+                            <p class="product_price">Price : $9.50</p>
+                        </div>
+                        <div class="shop">
+                            <button class="btn add-to-cart" data-name="Beef Chili" data-price="9.50">
+                                <i class="fa fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <p class="product_description">Tender beef slow-cooked with beans, tomatoes, and spices,
+                        delivering
+                        a hearty and flavorful comfort dish.</p>
+                </div>
+            </div>
+            <!-- End -->
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer_container">
+            <div class="footer_box">
+                <h3 class="footer_title name">YOUNG BLOOD</h3>
+                <div class="footer_list">
+                    <p class="footer_des">More than just a bar—Young Blood is a place to relax, celebrate, and create
+                        unforgettable moments through
+                        food, drinks, music, and community.</p>
+                </div>
+            </div>
+            <div class="footer_box ql">
+                <h3 class="footer_title">Quick Links</h3>
+                <ul class="footer_list">
+                    <li class="footer_item">
+                        <a href="index.html" class="footer_link"><i class="fa fa-chevron-right"></i>Home</a>
+                    </li>
+                    <li class="footer_item">
+                        <a href="about.html" class="footer_link"><i class="fa fa-chevron-right"></i>About</a>
+                    </li>
+                    <li class="footer_item">
+                        <a href="menu.html" class="footer_link"><i class="fa fa-chevron-right"></i>Menu</a>
+                    </li>
+                    <li class="footer_item">
+                        <a href="event.html" class="footer_link"><i class="fa fa-chevron-right"></i>Event</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="footer_box open">
+                <div class="footer_open">
+                    <h3 class="footer_title open">Opening Hours</h3>
+                    <div class="footer_list">
+                        <p class="open_date">Tuesday - Thursday: 5:00 PM - 12:00 AM</p>
+                        <p class="open_date">Friday - Saturday: 4:00 PM - 2:00 AM</p>
+                        <p class="open_date">Sunday Brunch: 11:00 AM - 4:00 PM</p>
+                        <p class="open_date">Closed Mondays</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer_box">
+                <h3 class="footer_title fu">Follow Us</h3>
+                <ul class="social_list">
+                    <li class="social_item">
+                        <a href="https://pbs.twimg.com/media/G3pBT_PXkAAyVDC.jpg" class="social_link"><i
+                                class="fab fa-facebook"></i></a>
+                    </li>
+                    <li class="social_item">
+                        <a href="https://pbs.twimg.com/media/G3pBT_PXkAAyVDC.jpg" class="social_link"><i
+                                class="fab fa-viber"></i></a>
+                    </li>
+                    <li class="social_item">
+                        <a href="https://pbs.twimg.com/media/G3pBT_PXkAAyVDC.jpg" class="social_link"><i
+                                class="fab fa-telegram"></i></a>
+                    </li>
+                    <li class="social_item">
+                        <a href="https://pbs.twimg.com/media/G3pBT_PXkAAyVDC.jpg" class="social_link"><i
+                                class="fab fa-youtube"></i></a>
+                    </li>
+                    <li class="social_item">
+                        <a href="https://pbs.twimg.com/media/G3pBT_PXkAAyVDC.jpg" class="social_link"><i
+                                class="fab fa-tiktok"></i></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Coded By Koe</p>
+        </div>
+    </footer>
+
+    <!-- Search Bar -->
+    <script>
+        const searchinput = document.getElementById("searchinput")
+        const products = document.getElementsByClassName("product_item")
+        searchinput.addEventListener("keyup", function () {
+            const filter = searchinput.value.toLowerCase()
+            for (let i = 0; i < products.length; i++) {
+                const title = products[i].getElementsByTagName("h3")[0].
+                    textContent.toLowerCase()
+                if (title.includes(filter)) {
+                    products[i].classList.remove("hidden")
+                } else {
+                    products[i].classList.add("hidden")
+                }
+            }
+        })
+    </script>
+
+    <!-- Add to cart -->
+    <script>
+        let cart = JSON.parse(sessionStorage.getItem('cart')) || {}
+        let addtocart = document.querySelectorAll('.add-to-cart')
+        addtocart.forEach((button) => {
+            button.addEventListener('click', (e) => {
+                let name = e.currentTarget.dataset.name;
+                let price = e.currentTarget.dataset.price;
+
+                if (cart[name]) {
+                    cart[name].quantity += 1
+                } else {
+                    cart[name] = { price, quantity: 1 }
+                }
+                sessionStorage.setItem('cart', JSON.stringify(cart))
+                alert(`${name} have been added to your card.`)
+            })
+        })</script>
+
+</html>
